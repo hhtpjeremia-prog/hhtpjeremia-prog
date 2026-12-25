@@ -52,7 +52,7 @@ Previously Data Analyst Intern at **Diskominfo Kabupaten Bogor** (Jul to Aug 202
 | Credential | Issuer | Verified Result / Link |
 | :--- | :--- | :--- |
 | AWS Certified AI Practitioner (AIF-C01) | Amazon Web Services | **1,000/1,000** · ID: `9355ac9346a147c6bf2a8193ca950a86` · [Verify](https://aws.amazon.com/verification) *(valid Nov 2026 to Nov 2029)* |
-| AWS AI Academy Intermediate Cohort | AWS & Dicoding | Selected **1 of 200** from 20,000+ applicants · Cert: `AWS2026/L2-AI-0043` · [Architecting on AWS](https://www.dicoding.com/academies/266/certificates/5036579) |
+| AWS AI Academy Intermediate Cohort | AWS & Dicoding | Selected **1 of 200** from 20,000+ applicants · Cert: `AWS2026/L2-AI-0043` · [Certificate](https://drive.google.com/file/d/15nVaFYflvDEFcrrCQuB2hBu0kG46kefj/view) |
 | Bootcamp Tempa (900 hours) | Dicoding | Grade A (`86`), Git & GitHub `100/100`, Capstone `98/100` |
 
 ## Core Tech Stack
