@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 218" width="880" height="218" role="img" aria-label="KerjaPraktik Knowledge Distillation benchmark on 254 frozen test frames: mAP@50 vs inference FPS">
+  <rect width="880" height="218" fill="#ffffff"/>
+  <text x="0" y="22" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600">KerjaPraktik: Knowledge Distillation Benchmark (254 frozen test frames)</text>
+  <text x="880" y="22" text-anchor="end" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">mAP@50 (scale 0 to 0.50)  |  FPS</text>
+
+  <!-- Row 1: Teacher v3 (0.4518 => 379.5px) -->
+  <text x="0" y="61" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Teacher v3 (Grounding DINO-tiny)</text>
+  <rect x="265" y="47" width="420" height="20" rx="3" fill="#f6f8fa"/>
+  <rect x="265" y="47" width="380" height="20" rx="3" fill="#8c959f"/>
+  <text x="702" y="61" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">0.4518</text>
+  <text x="880" y="61" text-anchor="end" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">3.86 FPS</text>
+
+  <!-- Row 2: Hybrid KD (0.4232 => 355.5px) [HIGHLIGHT] -->
+  <text x="0" y="96" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Student Hybrid KD (YOLO11n)</text>
+  <rect x="265" y="82" width="420" height="20" rx="3" fill="#f6f8fa"/>
+  <rect x="265" y="82" width="355" height="20" rx="3" fill="#0969da"/>
+  <text x="702" y="96" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">0.4232</text>
+  <text x="880" y="96" text-anchor="end" fill="#0969da" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">69.03 FPS (17.9x)</text>
+
+  <!-- Row 3: Response-Only KD (0.3662 => 307.6px) -->
+  <text x="0" y="131" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Student Response-Only KD</text>
+  <rect x="265" y="117" width="420" height="20" rx="3" fill="#f6f8fa"/>
+  <rect x="265" y="117" width="308" height="20" rx="3" fill="#d0d7de"/>
+  <text x="702" y="131" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">0.3662</text>
+  <text x="880" y="131" text-anchor="end" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">42.84 FPS</text>
+
+  <!-- Row 4: Student Baseline (0.3646 => 306.3px) -->
+  <text x="0" y="166" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Student Baseline (YOLO11n)</text>
+  <rect x="265" y="152" width="420" height="20" rx="3" fill="#f6f8fa"/>
+  <rect x="265" y="152" width="306" height="20" rx="3" fill="#d0d7de"/>
+  <text x="702" y="166" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">0.3646</text>
+  <text x="880" y="166" text-anchor="end" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">52.81 FPS</text>
+
+  <!-- Row 5: Feature-Only KD (0.3396 => 285.3px) -->
+  <text x="0" y="201" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Student Feature-Only KD</text>
+  <rect x="265" y="187" width="420" height="20" rx="3" fill="#f6f8fa"/>
+  <rect x="265" y="187" width="285" height="20" rx="3" fill="#d0d7de"/>
+  <text x="702" y="201" fill="#424a53" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">0.3396</text>
+  <text x="880" y="201" text-anchor="end" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">72.67 FPS</text>
+</svg>
