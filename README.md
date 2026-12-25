@@ -35,6 +35,3 @@ I build reproducible ETL pipelines, computer-vision distillation workflows, and 
 <br>
 
 **Stack:** Python · PyTorch · Ultralytics YOLO11 · Grounding DINO · OpenCV · Scikit-learn · XGBoost · LightGBM · Pandas · SQL · Streamlit · TiDB Vector · AWS
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
