@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 168" width="880" height="168" role="img" aria-label="Jeremia Hasiholan Hutapea, Data Science, ML and Computer Vision">
+  <rect width="880" height="168" fill="#0d1117"/>
+  <rect x="0" y="18" width="56" height="3" fill="#58a6ff"/>
+  <text x="0" y="72" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6">Jeremia Hasiholan Hutapea</text>
+  <text x="0" y="106" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Data Science, ML Engineering &amp; Computer Vision</text>
+  <text x="0" y="138" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Math @ ITS ('27)  ·  AWS Certified AI Practitioner (1,000/1,000)  ·  Surabaya, Indonesia</text>
+  <line x1="0" y1="167" x2="880" y2="167" stroke="#30363d" stroke-width="1"/>
+</svg>
