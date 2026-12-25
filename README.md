@@ -49,20 +49,20 @@ Previously Data Analyst Intern at **Diskominfo Kabupaten Bogor** (Jul to Aug 202
 
 ## Certifications & Training
 
-| Credential | Issuer | Verified Result / ID |
+| Credential | Issuer | Verified Result / Link |
 | :--- | :--- | :--- |
-| AWS Certified AI Practitioner (AIF-C01) | Amazon Web Services | **1,000/1,000** (ID: `9355ac9346a147c6bf2a8193ca950a86`, valid through Nov 2029) |
-| AWS AI Academy Intermediate Cohort | AWS & Dicoding | Selected **1 of 200** from 20,000+ applicants (`AWS2026/L2-AI-0043`) |
+| AWS Certified AI Practitioner (AIF-C01) | Amazon Web Services | **1,000/1,000** · ID: `9355ac9346a147c6bf2a8193ca950a86` · [Verify](https://aws.amazon.com/verification) *(valid Nov 2026 to Nov 2029)* |
+| AWS AI Academy Intermediate Cohort | AWS & Dicoding | Selected **1 of 200** from 20,000+ applicants · Cert: `AWS2026/L2-AI-0043` · [Architecting on AWS](https://www.dicoding.com/academies/266/certificates/5036579) |
 | Bootcamp Tempa (900 hours) | Dicoding | Grade A (`86`), Git & GitHub `100/100`, Capstone `98/100` |
 
 ## Core Tech Stack
 
 | Domain | Tools |
 | :--- | :--- |
-| Data & SQL | Python, Pandas, NumPy, Polars, PyArrow, SciPy, SQL, MySQL, Jupyter |
-| ML & Statistics | Scikit-learn, LightGBM, XGBoost, CatBoost, Statsmodels, Prophet, K-Means/RFM, Apriori, GroupKFold |
-| Vision & Applied AI | PyTorch, Ultralytics YOLO11, Grounding DINO, SAM 2, OpenCV, ByteTrack, TensorFlow/Keras, Groq API, Ollama, `BAAI/bge-m3`, TiDB Vector |
-| Engineering & BI | Git & GitHub, Streamlit, Plotly, TFLite, TFJS, AWS (EC2, S3, VPC, IAM) |
+| Data & SQL | ![Python](https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-1f2328?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-1f2328?style=flat-square&logo=numpy&logoColor=white) ![Polars](https://img.shields.io/badge/Polars-1f2328?style=flat-square&logo=polars&logoColor=white) ![PyArrow](https://img.shields.io/badge/PyArrow-1f2328?style=flat-square) ![SciPy](https://img.shields.io/badge/SciPy-1f2328?style=flat-square&logo=scipy&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-1f2328?style=flat-square&logo=mysql&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-1f2328?style=flat-square&logo=jupyter&logoColor=white) |
+| ML & Statistics | ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1f2328?style=flat-square&logo=scikitlearn&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-1f2328?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-1f2328?style=flat-square) ![CatBoost](https://img.shields.io/badge/CatBoost-1f2328?style=flat-square) ![Statsmodels](https://img.shields.io/badge/Statsmodels-1f2328?style=flat-square) ![Prophet](https://img.shields.io/badge/Prophet-1f2328?style=flat-square) |
+| Vision & Applied AI | ![PyTorch](https://img.shields.io/badge/PyTorch-1f2328?style=flat-square&logo=pytorch&logoColor=white) ![Ultralytics YOLO11](https://img.shields.io/badge/YOLO11-1f2328?style=flat-square&logo=ultralytics&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-1f2328?style=flat-square&logo=opencv&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-1f2328?style=flat-square&logo=tensorflow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-1f2328?style=flat-square&logo=keras&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-1f2328?style=flat-square&logo=ollama&logoColor=white) ![Hugging Face](https://img.shields.io/badge/BAAI%2Fbge--m3-1f2328?style=flat-square&logo=huggingface&logoColor=white) ![Grounding DINO](https://img.shields.io/badge/Grounding%20DINO-1f2328?style=flat-square) ![SAM 2](https://img.shields.io/badge/SAM%202-1f2328?style=flat-square) ![TiDB Vector](https://img.shields.io/badge/TiDB%20Vector-1f2328?style=flat-square) |
+| Engineering & BI | ![Git](https://img.shields.io/badge/Git-1f2328?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-1f2328?style=flat-square&logo=github&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-1f2328?style=flat-square&logo=streamlit&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-1f2328?style=flat-square&logo=plotly&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-1f2328?style=flat-square) ![TFLite](https://img.shields.io/badge/TFLite-1f2328?style=flat-square) ![TFJS](https://img.shields.io/badge/TFJS-1f2328?style=flat-square) |
 
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
