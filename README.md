@@ -66,4 +66,10 @@ Previously Data Analyst Intern at **Diskominfo Kabupaten Bogor** (Jul to Aug 202
 | Engineering & BI | ![Git](https://img.shields.io/badge/Git-1f2328?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-1f2328?style=flat-square&logo=github&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-1f2328?style=flat-square&logo=streamlit&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-1f2328?style=flat-square&logo=plotly&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-1f2328?style=flat-square) ![TFLite](https://img.shields.io/badge/TFLite-1f2328?style=flat-square) ![TFJS](https://img.shields.io/badge/TFJS-1f2328?style=flat-square) |
 
 <!--START_SECTION:waka-->
+```text
+Last 7 days: 0 hrs 29 mins
+
+Jupyter Notebook 0 hrs 24 mins  ██████████████████░░  88.1%
+Python           0 hrs 3 mins   ██░░░░░░░░░░░░░░░░░░  11.9%
+```
 <!--END_SECTION:waka-->
