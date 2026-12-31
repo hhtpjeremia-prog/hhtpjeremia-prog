@@ -67,9 +67,9 @@ Previously Data Analyst Intern at **Diskominfo Kabupaten Bogor** (Jul to Aug 202
 
 <!--START_SECTION:waka-->
 ```text
-Last 7 days: 5 hrs 39 mins
+Last 7 days: 7 hrs 12 mins
 
-Jupyter Notebook 5 hrs 24 mins  ███████████████████░  96.3%
-Python           0 hrs 12 mins  █░░░░░░░░░░░░░░░░░░░   3.7%
+Jupyter Notebook 6 hrs 58 mins  ███████████████████░  97.1%
+Python           0 hrs 12 mins  █░░░░░░░░░░░░░░░░░░░   2.9%
 ```
 <!--END_SECTION:waka-->
